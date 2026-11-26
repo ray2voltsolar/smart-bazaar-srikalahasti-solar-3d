@@ -1,0 +1,23 @@
+{
+ "note": "Esri World Imagery. Plan-coordinate extent of each image: x east, y north, metres from the plan origin (centre of the sheet roof). Image row 0 is the NORTH edge. Zoom 19 and above are not published for this town, so the ground is soft (0.58 m/px).",
+ "attribution": "Imagery \u00a9 Esri, Maxar, Earthstar Geographics",
+ "registration": "shifted by (-5.4 m, -2.5 m) to agree with the higher-resolution capture used for the roof trace",
+ "z18": {
+  "file": "assets/sat_z18.jpg",
+  "minX": -280.67,
+  "maxX": 313.3,
+  "minY": -220.57,
+  "maxY": 373.39,
+  "mpp": 0.58005,
+  "px": 1024
+ },
+ "z17": {
+  "file": "assets/sat_z17.jpg",
+  "minX": -577.65,
+  "maxX": 610.28,
+  "minY": -517.56,
+  "maxY": 670.38,
+  "mpp": 1.16009,
+  "px": 1024
+ }
+}
